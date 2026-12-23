@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#04142b">
-<meta name="description" content="Personal research homepage of Jason Peng, covering curriculum-order convergence, observation cost, Eruntyka cue experiments, and five Zenodo preprints on quantum memory, gated layers, feedback sampling, lonely runners, and Austin identities." data-cn-meta="Jason Peng 个人研究主页，涵盖课程顺序收敛、观测成本、Eruntyka 线索实验，以及五篇关于量子记忆、门控层宽度、反馈采样、孤独跑者与 Austin 恒等式的 Zenodo 预印本。">
+<meta name="description" content="Personal research homepage of Jason Peng, covering curriculum-order convergence, observation cost, Eruntyka cue experiments, and five Zenodo preprints on quantum memory, gated layers, feedback sampling, lonely runners, and Austin identities.">
 <title>Jason Peng — Mathematics &amp; Intelligence</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNTYgNDYiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZmlsbD0iI2FjZjZmZiIgZD0iTTIgMTMgMjQgMTQgNTIgMiAzMCAzMyAxNiAyOVoiLz48cGF0aCBmaWxsPSIjNWRkY2VhIiBkPSJNMiAxMyAyNiAyMSA1MiAyIDE2IDI5WiIvPjxwYXRoIGZpbGw9IiMzNjg3YzgiIGQ9Im0xNiAyOSA5LTggNCAyMVoiLz48cGF0aCBmaWxsPSIjZmY5MWJjIiBkPSJNMjUgMjEgNTIgMiAzNiAzMVoiLz48cGF0aCBmaWxsPSIjZmZjY2RmIiBkPSJNMjUgMjEgMzYgMzEgNDIgNDBaIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTM2IDMxIDUyIDIgNDIgNDBaIi8+PHBhdGggZmlsbD0iI2ZmZjdkNyIgZD0iTTEyIDBxMSA1IDYgNi01IDEtNiA2LTEtNS02LTYgNS0xIDYtNiIvPjwvc3ZnPgo=" type="image/svg+xml">
 <style>
@@ -27,7 +27,7 @@ svg:not(.symbol,.artwork){width:1.35em;height:1.35em;fill:none;stroke:currentCol
 .skip{position:fixed;left:3%;top:-80px;background:var(--navy);padding:16px;z-index:99}.skip:focus{top:0}
 .mast,footer{position:fixed;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;z-index:9;padding:0 var(--pad);height:var(--header)}
 .mast.solid,.mast.open{background:#031427;height:70px;border-bottom:1px solid #bddbff1c}
-.brand,.actions,.sponsor,#language,.quiet,.pill,.controls,.media,.viewer,#sound,.intro-actions,.kicker,.email,.circle,.paper-controls,nav{display:flex;align-items:center}
+.brand,.actions,.sponsor,.quiet,.pill,.controls,.media,.viewer,#sound,.intro-actions,.kicker,.email,.circle,.paper-controls,nav{display:flex;align-items:center}
 .brand{gap:10px;font-size:24px;letter-spacing:-1px;font-weight:600;line-height:1}
 .brand img{width:41px;height:auto}
 nav{position:absolute;left:50%;transform:translateX(-50%);gap:clamp(27px,3.4vw,65px)}
@@ -36,7 +36,6 @@ nav a{color:#daebff;position:relative;line-height:2.8}
 nav a:after{content:"";position:absolute;background:var(--pink);width:5px;height:5px;left:calc(50% - 2.5px);bottom:-1px;border-radius:100%;transform:scale(0);transition:transform .25s}
 nav a[aria-current]{color:white}nav a[aria-current]:after{transform:scale(1)}
 .actions{gap:clamp(22px,2.4vw,42px)}
-#language{gap:9px;font-size:14px;min-height:44px}
 .sponsor{gap:9px;border:1px solid #ffe5f689;border-radius:30px;padding:10px 21px;line-height:1.4}
 .sponsor svg{color:var(--pink);width:17px}
 #menu{display:none}
@@ -89,11 +88,6 @@ dialog .intro-actions{margin-top:20px}
 textarea{width:100%;font:16px var(--body);margin:0 auto 20px;padding:10px;background:#03132a;color:white}
 #toast{position:fixed;bottom:30px;left:50%;transform:translate(-50%,10px);opacity:0;pointer-events:none;background:#c7fff2;color:#082f3c;border-radius:22px;font-weight:550;padding:10px 24px;transition:.25s;z-index:50;white-space:nowrap}
 #toast.visible{opacity:1;transform:translate(-50%,0)}
-:lang(zh-CN) .kicker{letter-spacing:.16em}
-:lang(zh-CN) .mission{line-height:1.75;font-size:clamp(20px,1.85vw,36px)}
-:lang(zh-CN) .mission em,:lang(zh-CN) h2 em{font:inherit}
-:lang(zh-CN) h2{font:500 clamp(38px,4.4vw,84px)/1.27 var(--body);letter-spacing:-.05em}
-:lang(zh-CN) dialog h2{font-size:32px}
 @media(max-width:840px){
  :root{--pad:6vw}.mast{height:76px}.mast.solid,.mast.open{height:66px}
  nav{display:none;transform:none;top:100%;left:0;right:0;align-items:stretch;background:#031427;flex-direction:column;padding:6px 6vw 25px;gap:4px}
@@ -192,13 +186,9 @@ footer .brand{display:none}footer>span{font-size:13px;color:#d6e2f9}
 footer .quiet{gap:7px;font-size:14px}
 dialog{background:#061931f7;border:1px solid #80d4e563;padding:38px;max-height:88svh;width:min(605px,92vw)}
 dialog h2{font-size:49px}dialog p:not(.kicker){font-size:15px}
-:lang(zh-CN) .content h2{font:500 clamp(35px,min(4.3vw,8vh),78px)/1.31 var(--body);letter-spacing:-.048em}
-:lang(zh-CN) .content h2 em{font:inherit}
-:lang(zh-CN) .content p:not(.kicker){line-height:1.9}
-:lang(zh-CN) .mission{font-size:clamp(20px,1.8vw,33px)}
 body.still *,body.still *::before,body.still *::after{animation:none!important;transition:none!important}
 @media(hover:hover){
- nav a:hover,.sponsor:hover,.quiet:hover,#language:hover,.email:hover,summary:hover,#sound:hover,.circle:hover{color:var(--aqua)}
+ nav a:hover,.sponsor:hover,.quiet:hover,.email:hover,summary:hover,#sound:hover,.circle:hover{color:var(--aqua)}
  .circle:hover{background:#a6fafa21;transform:scale(1.09)}
  main .pill:hover:after{transform:scaleX(.6)}main .pill:hover{color:var(--pink)}
  .select-paper:hover:before{transform:scale(1.22) rotate(-12deg);border-color:#ffcae0}
@@ -229,8 +219,7 @@ body.still *,body.still *::before,body.still *::after{animation:none!important;t
  .hero-copy h1{font-size:clamp(88px,min(27vw,14svh),156px);margin:8px auto 17px}
  .hero-copy .intro-actions,.hero-copy .kicker{justify-content:center}
  .hero-copy .intro-actions{margin-top:23px;gap:26px}
- .mission,:lang(zh-CN) .mission{font-size:clamp(16px,4.2vw,24px);line-height:1.4}
- :lang(zh-CN) .mission{line-height:1.75}
+ .mission{font-size:clamp(16px,4.2vw,24px);line-height:1.4}
  .kicker,.content .kicker{font-size:10px;gap:9px;letter-spacing:.18em}
  .hero-copy .kicker svg{width:13px}
  .hero-copy .kicker:after{content:"✦";font-size:15px}
@@ -240,7 +229,6 @@ body.still *,body.still *::before,body.still *::after{animation:none!important;t
  main .content .wrap,#research .wrap,#papers .wrap,#about .wrap{width:100%;margin:auto;max-width:680px}
  #research:before,#papers:before,#about:before{background:linear-gradient(transparent 13%,#02132835 26%,#02132bd9 42%,#02142cf2 72%,#02142cda 88%,transparent 100%);transform:none}
  .content h2{margin:14px 0 25px;font-size:clamp(42px,10.6vw,64px)}
- :lang(zh-CN) .content h2{font-size:clamp(31px,8vw,54px)}
  .content p:not(.kicker){font-size:16px}
  .content .wrap{transform:none;opacity:1}
  .chooser{margin-bottom:23px}.paper h3{font-size:23px;margin:14px 0}
@@ -257,7 +245,6 @@ body.still *,body.still *::before,body.still *::after{animation:none!important;t
  #veil{background:linear-gradient(#03142b99,transparent 16%,transparent 85%,#03142bda)}
 }
 @media(max-width:530px){
- #language svg{display:none}
  .circle{width:38px;height:38px}
  .media{gap:12px}#sound{gap:9px;font-size:12px}
  
@@ -342,14 +329,12 @@ footer{position:relative;z-index:2;top:auto;left:auto;right:auto;height:100px;pa
  .hero-copy h1{font-size:clamp(88px,min(27vw,13svh),151px);margin:8px auto 22px;max-width:85%}
  .hero-copy .kicker,.hero-copy .intro-actions{justify-content:center}
  .hero-copy .intro-actions{margin-top:24px;gap:27px}
- .mission,:lang(zh-CN) .mission{font-size:clamp(16px,4.2vw,24px);line-height:1.5}
- :lang(zh-CN) .mission{line-height:1.85}
+ .mission{font-size:clamp(16px,4.2vw,24px);line-height:1.5}
  #home:before{background:linear-gradient(#03152822 0%,#03152855 30%,transparent 52%)}
  .content{padding:clamp(302px,46svh,605px) 7vw 95px;min-height:100svh}
  main .content .wrap,#research .wrap,#papers .wrap,#about .wrap{width:100%;max-width:640px;margin:0 auto;transform:none;opacity:1}
  #research:before,#papers:before,#about:before{background:linear-gradient(transparent 18%,#03152832 29%,#031528d4 39%,#031528f2 73%,#03152834);transform:none}
  .content h2{font-size:clamp(42px,10.6vw,67px);margin:18px 0 27px}
- :lang(zh-CN) .content h2{font-size:clamp(30px,7.8vw,55px)}
  .content p:not(.kicker){font-size:16px;line-height:1.8}
  .records{min-height:380px}.paper h3{font-size:24px;line-height:1.3}
  .paper-controls{flex-wrap:wrap;justify-content:flex-start;gap:21px}
@@ -363,7 +348,6 @@ footer{position:relative;z-index:2;top:auto;left:auto;right:auto;height:100px;pa
 }
 @media(max-width:370px){
  .mast .actions{gap:6px}.mast .brand{font-size:18px;gap:4px}.mast .brand img{width:29px}
- #language{font-size:12px;min-width:27px}
  .mast .media #sound{width:28px;min-width:28px}.mast .media #motion{width:31px;min-width:31px}
  .mast #menu{width:34px}
  .hero-copy .intro-actions{gap:22px}
@@ -388,7 +372,6 @@ footer{position:relative;z-index:2;top:auto;left:auto;right:auto;height:100px;pa
 .mast.open #menu i+i{transform:translateY(-3.75px) rotate(-45deg)}
 body.still{scroll-behavior:auto}
 html:has(body.still){scroll-behavior:auto}
-#language{justify-content:center;min-width:34px}
 #sound,#motion{background:transparent}
 .mast .media #motion{border:0}
 .mast .media #sound,.mast .media #motion{color:#effbff}
@@ -449,7 +432,6 @@ h2,.paper,details,summary,.select-paper,.intro-actions,.paper-controls,footer a{
 @media(max-width:370px){
  .mast .actions{gap:3px}
  .mast .brand{font-size:18px;gap:4px}
- #language{font-size:13px}
  .hero-copy .intro-actions{gap:15px}
  #home{padding-top:82px;min-height:max(100svh,640px)}
  .hero-copy h1{font-size:81px;margin:4px auto 14px}
@@ -462,7 +444,7 @@ h2,.paper,details,summary,.select-paper,.intro-actions,.paper-controls,footer a{
  #home{min-height:max(403px,100svh);padding-block:66px 61px}
  .hero-copy h1{font-size:79px;margin:4px 0 15px}
  .hero-copy .intro-actions{margin-top:14px}
- .mission,:lang(zh-CN) .mission{font-size:16px;line-height:1.45}
+ .mission{font-size:16px;line-height:1.45}
  .controls{bottom:9px}
  .mast nav a,.mast nav .mobile-support{line-height:42px}
  .content{padding-block:83px 57px;min-height:100svh}
@@ -471,7 +453,7 @@ h2,.paper,details,summary,.select-paper,.intro-actions,.paper-controls,footer a{
 }
 @media(max-width:760px) and (max-height:520px){
  .content{padding-top:clamp(166px,49svh,260px)}
- .content h2,:lang(zh-CN) .content h2{font-size:clamp(28px,7.8svh,40px)}
+ .content h2{font-size:clamp(28px,7.8svh,40px)}
  .mast nav a,.mast nav .mobile-support{line-height:42px}
  :root{--header:55px}
  #home{min-height:678px;padding-top:75px}
@@ -513,11 +495,9 @@ main>section:before{mask-image:linear-gradient(transparent,black min(14svh,110px
 @media(max-height:510px) and (min-width:761px){.hero-copy #name{font-size:min(9.5vw,18vh)}}
 
 .mission{max-width:23em;text-wrap:balance}
-:lang(zh-CN) .mission{max-width:none}
 #research summary span,.content h2{text-wrap:balance}
 #research summary span{line-height:1.28}
 @media(max-width:760px),(max-aspect-ratio:1/1){.mission{margin-inline:auto}}
-@media(max-width:420px){:lang(zh-CN) .mission{font-size:4.45vw}}
 @media(min-width:761px) and (max-height:510px){.mission{font-size:15px;line-height:1.35}}
 
 /* Scene timeline */
@@ -540,42 +520,31 @@ main>section:before{mask-image:linear-gradient(transparent,black min(14svh,110px
  color:#dceaf8;letter-spacing:.06em;font-size:13px}
 @media(max-width:760px){.viewer #caption{font-size:12px;margin-left:10px}}
 
-/* Celestial controls */
-.mast .actions{--ink:#d5e6fb;--shine:#a0f5ef}
-.mast #language,.mast #sound,.mast #motion,.mast #menu{
- padding:0;margin:0;position:relative;border:0;color:var(--ink);background:transparent;
- min-width:36px;width:36px;height:44px;border-radius:0;justify-content:center;
- align-items:center;transition:color .25s,opacity .25s;box-shadow:none
+/* Compact controls share a 24-unit drawing grid. */
+.mast .actions .media{gap:0}
+.mast .actions .media #sound,.mast .actions .media #motion,.mast .actions #menu{
+ width:42px;min-width:42px;height:44px;padding:0;margin:0;position:relative;
+ border:0;box-shadow:none;background:transparent;border-radius:0;
+ align-items:center;justify-content:center;gap:0;color:#d0dfef;transition:color .24s
 }
-.mast #language span{font:italic 24px/1 var(--book);letter-spacing:.015em;text-transform:none}
-html[lang=en] .mast #language span{font:400 17px/1 "Songti SC","STSong","SimSun",serif;letter-spacing:0}
-.mast #sound i,.mast .actions .media #sound span,.mast #language:after,.mast #menu:after{display:none}
-.mast .actions .media #sound{width:38px;min-width:38px;gap:0}
-.mast #sound .tide,.mast #menu .atlas,.mast #motion svg{display:block;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
-.mast #sound .tide{width:29px;height:25px;overflow:visible}
-.mast #sound .tide path:last-child{opacity:.46}
-.mast #sound[aria-pressed=true]{color:var(--shine)}
-.mast #sound[aria-pressed=true] .tide path{transform-origin:center;animation:swell 2.2s ease-in-out infinite}
-.mast #sound[aria-pressed=true] .tide path:last-child{animation-delay:-1.1s}
-@keyframes swell{0%,100%{transform:scaleY(.55)}50%{transform:scaleY(1.1)}}
-.mast #motion svg{width:22px;height:22px;stroke-width:1.5}
-.mast .actions .media{gap:2px}
-.mast #menu .atlas{width:28px;height:28px;stroke-width:1.35}
-.mast #menu .atlas circle{fill:#f8bddc;stroke:#071831;stroke-width:.7}
-.mast #menu .fold,.mast.open #menu .sky-lines{display:none}
-.mast.open #menu .fold{display:block}
-.mast .actions :is(#language,#motion,#sound,#menu):is(:hover,:focus-visible){color:var(--shine);background:transparent}
+.mast .actions .media #sound .tide,.mast .actions .media #motion svg,.mast .actions #menu .atlas{
+ display:block;width:23px;height:23px;stroke:currentColor;stroke-width:1.55;
+ stroke-linecap:round;stroke-linejoin:round;fill:none
+}
+.mast .actions #menu .fold,.mast.open .actions #menu .sky-lines{display:none}
+.mast.open .actions #menu .fold{display:block}
+.mast .actions .media #sound[aria-pressed=true],.mast .actions .media :is(#sound,#motion):is(:hover,:focus-visible),.mast .actions #menu:is(:hover,:focus-visible){color:#a0f5ef;background:transparent}
+.mast #sound[aria-pressed=true] .tide path{transform-origin:center;animation:swell 2.6s ease-in-out infinite}
+@keyframes swell{0%,100%{transform:scaleY(.74)}50%{transform:scaleY(1.04)}}
+body.still .mast #sound .tide path{animation:none}
 @media(max-width:980px),(max-aspect-ratio:1/1){
- .mast .actions{gap:6px}
- .mast .actions #menu{display:flex;margin-right:-6px}
- .mast .actions .media :is(#motion,#sound),.mast #language,.mast .actions #menu{width:42px;min-width:42px;height:44px}
+ .mast .actions{gap:0}
+ .mast .actions .sponsor{margin-right:9px}
+ .mast .actions #menu{display:flex;margin-right:-10px}
 }
-@media(max-width:390px){
- .mast .actions,.mast .actions .media{gap:0}
- .mast .actions .media :is(#motion,#sound),.mast #language,.mast .actions #menu{width:38px;min-width:38px}
-}
-@media(max-width:350px){
- .mast .actions .media :is(#motion,#sound),.mast #language,.mast .actions #menu{width:35px;min-width:35px}
+@media(max-width:370px){
+ .mast .actions .media #sound,.mast .actions .media #motion,.mast .actions #menu{width:37px;min-width:37px}
+ .mast .actions .sponsor{margin-right:3px}
 }
 #papers .chooser{position:relative;display:flex;align-items:start;justify-content:space-between;
  height:71px;width:min(100%,376px);max-width:100%;margin:12px 0 23px;gap:0;isolation:isolate}
@@ -631,30 +600,22 @@ html[lang=en] .mast #language span{font:400 17px/1 "Songti SC","STSong","SimSun"
 .content .kicker{letter-spacing:.17em}
 .content p:not(.kicker){color:#d4e2f0}
 #support .intro-actions .pill:after{background:#ffce96}
-html[lang=zh-CN] .content h2,html[lang=zh-CN] .mission em{font-family:'Songti SC',STSong,'Noto Serif CJK SC','SimSun',serif;letter-spacing:.03em}
-html[lang=zh-CN] .content h2{font-weight:400}
-html[lang=zh-CN] #about h2{letter-spacing:.12em}
-html[lang=zh-CN] .content p:not(.kicker){line-height:1.95;letter-spacing:.018em}
-html[lang=zh-CN] .content .kicker{letter-spacing:.16em}
 @media(min-width:761px) and (min-aspect-ratio:1001/1000){
  #research .wrap{width:min(46vw,790px);margin-right:1vw}
  #papers .wrap{width:min(46vw,800px)}
  #about .wrap{width:min(41vw,700px);margin-right:2vw}
  #research h2,#papers h2{font-size:clamp(42px,4vw,78px);margin:16px 0 0}
- html[lang=zh-CN] #research h2,html[lang=zh-CN] #papers h2{font-size:clamp(33px,3.25vw,62px)}
  #papers .chooser{margin:20px 0 26px}
  #papers .records{min-height:clamp(360px,27vw,488px)}
  #papers .paper p,#research details p{max-width:60ch}
  #about h2{margin-bottom:clamp(30px,4.4vh,65px)}
  #support .wrap{width:min(49vw,635px)}
  #support h2{font-size:clamp(50px,5.3vw,96px)}
- html[lang=zh-CN] #support h2{font-size:clamp(36px,3.7vw,72px)}
 }
 @media(max-width:760px),(max-aspect-ratio:1/1){
  #research,#papers,#about{padding:clamp(245px,34svh,415px) 7vw clamp(62px,9svh,115px);min-height:0}
  #research:before,#papers:before,#about:before{background:linear-gradient(transparent 12%,#04152a11 19%,#031528cb 33%,#031528f0 69%,#0315286b 91%,transparent)}
  #research h2,#papers h2{font-size:clamp(35px,8.7vw,55px);margin:13px 0 20px}
- html[lang=zh-CN] #research h2,html[lang=zh-CN] #papers h2{font-size:clamp(27px,7.1vw,48px)}
  #papers .paper h3{font-size:clamp(29px,7.85vw,43px);margin:13px 0 18px;line-height:1.08;text-wrap:pretty}
  #papers .chooser{margin:0 0 12px;width:min(100%,336px)}
  #research summary{gap:9px;font-size:clamp(17px,4.5vw,22px)}
@@ -700,9 +661,6 @@ body.still #home .controls .scroll{transition:none}
   font:400 clamp(26px,3.5svh,34px)/1.8 var(--book);
   color:#b3cce2;letter-spacing:.01em
  }
- html[lang=zh-CN] .mast #links a{
-  font:400 20px/2.65 "Songti SC","STSong","SimSun",serif;letter-spacing:.1em
- }
  .mast #links a[aria-current]{color:var(--pink)}
  .mast #links a:focus-visible{outline-offset:-1px}
  .mast #links a:after{top:50%;right:2px}
@@ -738,7 +696,6 @@ body.still #home .controls .scroll{transition:none}
  footer .quiet{justify-self:end;white-space:nowrap}
  footer .credit{color:#b4c9dd;line-height:1.6;font-size:13px;text-align:center;text-wrap:balance}
  footer .credit em{white-space:nowrap;font:italic 20px/1 var(--book);color:#ffe0bc;letter-spacing:.015em;vertical-align:-1px}
- html[lang=zh-CN] footer .credit{letter-spacing:.035em}
 }
 @media screen and (max-width:760px),screen and (max-aspect-ratio:1/1){
  footer{grid-template-columns:1fr auto;height:auto;min-height:114px;gap:4px 10px;padding:10px 6vw max(22px,env(safe-area-inset-bottom))}
@@ -763,63 +720,62 @@ body.still #home .controls .scroll{transition:none}
  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
  <symbol id="shine" viewBox="0 0 40 40"><path stroke="none" fill="currentColor" d="M20 0C22 14 25 18 40 20C25 22 22 26 20 40C18 26 15 22 0 20C15 18 18 14 20 0"/></symbol>
 </defs></svg>
-<a href="#research" class="skip" data-cn="跳至研究">Skip to research</a>
+<a href="#research" class="skip">Skip to research</a>
 <header class="mast">
  <a class="brand" href="#home"><img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNTYgNDYiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZmlsbD0iI2FjZjZmZiIgZD0iTTIgMTMgMjQgMTQgNTIgMiAzMCAzMyAxNiAyOVoiLz48cGF0aCBmaWxsPSIjNWRkY2VhIiBkPSJNMiAxMyAyNiAyMSA1MiAyIDE2IDI5WiIvPjxwYXRoIGZpbGw9IiMzNjg3YzgiIGQ9Im0xNiAyOSA5LTggNCAyMVoiLz48cGF0aCBmaWxsPSIjZmY5MWJjIiBkPSJNMjUgMjEgNTIgMiAzNiAzMVoiLz48cGF0aCBmaWxsPSIjZmZjY2RmIiBkPSJNMjUgMjEgMzYgMzEgNDIgNDBaIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTM2IDMxIDUyIDIgNDIgNDBaIi8+PHBhdGggZmlsbD0iI2ZmZjdkNyIgZD0iTTEyIDBxMSA1IDYgNi01IDEtNiA2LTEtNS02LTYgNS0xIDYtNiIvPjwvc3ZnPgo=" width="47" height="44" alt="">Jason Peng</a>
- <nav id="links" aria-label="Main" data-label="主导航">
-   <a href="#home" aria-current="location" data-cn="首页">Home</a>
-   <a href="#research" data-cn="研究">Research</a>
-   <a href="#papers" data-cn="论文">Papers</a>
-   <a href="#about" data-cn="关于我">About</a>
-   <a class="mobile-support" href="#support" data-cn="支持研究">Support</a>
+ <nav id="links" aria-label="Main">
+   <a href="#home" aria-current="location">Home</a>
+   <a href="#research">Research</a>
+   <a href="#papers">Papers</a>
+   <a href="#about">About</a>
+   <a class="mobile-support" href="#support">Support</a>
  </nav>
  <div class="actions">
-   <button id="language" aria-label="切换为中文"><span>中</span></button>
-   <a class="sponsor" href="#support"><svg><use href="#heart"/></svg><span data-cn="支持研究">Support</span></a>
-   <div class="media" role="group" aria-label="Scene controls" data-label="画面与声音">
-      <button id="sound" aria-pressed="false"><svg class="tide" viewBox="0 0 32 26" aria-hidden="true"><path d="M1 13 C6 13 7 5 11 5 S17 21 21 21 S26 13 31 13"/><path d="M1 13 C6 13 7 18 11 18 S17 8 21 8 S26 13 31 13"/></svg><i aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i><span>Sound off</span></button>
-      <button id="motion" class="circle" aria-label="Pause animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg></button>
+   <a class="sponsor" href="#support"><svg><use href="#heart"/></svg><span>Support</span></a>
+   <div class="media" role="group" aria-label="Scene controls">
+      <button id="sound" aria-pressed="false" aria-label="Play Waltz of the Flowers"><svg class="tide" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5v3 M8 7v10 M12 4.5v15 M16 8v8 M20 10v4"/></svg></button>
+      <button id="motion" class="circle" aria-label="Pause animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.25 5.5v13m7.5-13v13"/></svg></button>
     </div>
-   <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu" data-label="菜单"><svg class="atlas" viewBox="0 0 32 32" aria-hidden="true"><g class="sky-lines"><path d="M3 11.5 Q15 15 29 7 M3 21 Q15 24 29 16.5"/><circle cx="10" cy="12.4" r="1.55"/><circle cx="22.5" cy="19.4" r="1.65"/></g><path class="fold" d="M8 8L24 24 M24 8L8 24"/></svg></button>
+   <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu"><svg class="atlas" viewBox="0 0 24 24" aria-hidden="true"><path class="sky-lines" d="M4 8.5 Q12 9.5 20 7.5 M4 16 Q12 17 20 15"/><path class="fold" d="M6 6l12 12M18 6L6 18"/></svg></button>
  </div>
 </header>
 <main>
  <section id="home" aria-labelledby="name">
    <div class="hero-copy">
-    <p class="kicker"><svg><use href="#shine"/></svg><span data-cn="本科生 · 独立研究者">Independent researcher</span></p>
+    <p class="kicker"><svg><use href="#shine"/></svg><span>Independent researcher</span></p>
     <h1 id="name">Jason Peng<svg aria-hidden="true"><use href="#shine"/></svg></h1>
-    <p class="mission" data-copy-id="H03" data-cn="两种截然不同的&lt;em&gt;智慧&lt;/em&gt;，&lt;br&gt;会独立发现哪些相同的&lt;em&gt;真理&lt;/em&gt;？&lt;br&gt;又能教会彼此看见什么？">What truths would radically different <em>minds</em> discover independently?<br>What could they teach each other to <em>see</em>?</p>
-    <div class="intro-actions"><a class="pill" href="#research"><span data-cn="探索研究">Explore research</span><svg class="down"><use href="#arrow"/></svg></a><a class="quiet" href="#papers"><span data-cn="阅读论文">Papers</span><svg class="ne"><use href="#arrow"/></svg></a></div>
+    <p class="mission" data-copy-id="H03">What truths would radically different <em>minds</em> discover independently?<br>What could they teach each other to <em>see</em>?</p>
+    <div class="intro-actions"><a class="pill" href="#research"><span>Explore research</span><svg class="down"><use href="#arrow"/></svg></a><a class="quiet" href="#papers"><span>Papers</span><svg class="ne"><use href="#arrow"/></svg></a></div>
    </div>
    <div class="controls">
-    <div class="viewer" role="group" aria-label="Choose scene" data-label="选择画面">
+    <div class="viewer" role="group" aria-label="Choose scene">
      <button class="scene-track" aria-label="Silk" aria-pressed="true"><i></i></button>
-     <button class="scene-track" aria-label="Iridescence" data-label="虹彩" aria-pressed="false"><i></i></button>
-     <button class="scene-track" aria-label="Afterimage" data-label="残像" aria-pressed="false"><i></i></button>
+     <button class="scene-track" aria-label="Iridescence" aria-pressed="false"><i></i></button>
+     <button class="scene-track" aria-label="Afterimage" aria-pressed="false"><i></i></button>
      <span id="caption" aria-hidden="true">Silk</span>
     </div>
-    <a href="#research" class="scroll" aria-label="Scroll to research" data-label="下滑查看研究"><svg viewBox="0 0 20 30"><rect x="2" y="1.5" width="16" height="27" rx="8"/><path d="M10 8v5"/></svg></a>
+    <a href="#research" class="scroll" aria-label="Scroll to research"><svg viewBox="0 0 20 30"><rect x="2" y="1.5" width="16" height="27" rx="8"/><path d="M10 8v5"/></svg></a>
     
    </div>
  </section>
  <section id="research" class="content">
   <div class="wrap">
-   <p class="kicker"><svg><use href="#shine"/></svg><span data-cn="进行中的研究">Research in progress</span></p>
-   <h2 tabindex="-1" data-copy-id="R02" data-cn="我手头的&lt;em&gt;三个问题&lt;/em&gt;">Three problems I am <em>working on</em></h2>
+   <p class="kicker"><svg><use href="#shine"/></svg><span>Research in progress</span></p>
+   <h2 tabindex="-1" data-copy-id="R02">Three problems I am <em>working on</em></h2>
    <div class="questions">
     
     <div class="topics">
      <details open name="focus">
-      <summary><small>01</small><span data-copy-id="R03" data-cn="同样的练习，顺序有多重要？">How much does the order of practice matter?</span></summary>
-      <div><p data-copy-id="R04" data-cn="把课表上每三道相邻的题抄在一张卡片上，第一张抄第 1 到 3 题，第二张抄第 2 到 4 题，依次往下。两张课表用的题一样，洗过牌后，连两副卡片都能一张张配对。可让模型照着原来的课表反复练习，收敛的快慢却可能不同。">Take two schedules with the same exercises. Write exercises 1 to 3 on one card, 2 to 4 on the next, and so on. Shuffle both decks. Every card in one can have an exact match in the other, yet a model trained repeatedly on the original schedules can converge faster on one than on the other.</p><small data-cn="课程顺序 · 理论研究">Learning dynamics · Theory</small></div>
+      <summary><small>01</small><span data-copy-id="R03">How much does the order of practice matter?</span></summary>
+      <div><p data-copy-id="R04">Take two schedules with the same exercises. Write exercises 1 to 3 on one card, 2 to 4 on the next, and so on. Shuffle both decks. Every card in one can have an exact match in the other, yet a model trained repeatedly on the original schedules can converge faster on one than on the other.</p><small>Learning dynamics · Theory</small></div>
      </details>
      <details name="focus">
-      <summary><small>02</small><span data-copy-id="R06" data-cn="多看一次，什么时候划算？">When is one more observation worth it?</span></summary>
-      <div><p data-copy-id="R07" data-cn="假如看一眼公交到站时间要花钱，你愿意付多少？如果还得等十分钟，你可能就走路去了。可要是外面下着大雨，等多久你都得坐车，这条消息又值多少钱？">Two environments can match on every observation so far yet call for different actions. I study when the decision gain from one extra observation justifies its cost.</p><small data-cn="主动取证 · 决策理论">Active learning · Decision theory</small></div>
+      <summary><small>02</small><span data-copy-id="R06">When is one more observation worth it?</span></summary>
+      <div><p data-copy-id="R07">Two environments can match on every observation so far yet call for different actions. I study when the decision gain from one extra observation justifies its cost.</p><small>Active learning · Decision theory</small></div>
      </details>
      <details name="focus">
-      <summary><small>03</small><span data-copy-id="R09" data-cn="对调答题栏，模型会换一条线索吗？">Can swapping answer slots change which clue a model picks?</span></summary>
-      <div><p data-copy-id="R10" data-cn="在 Eruntyka 里，Transformer 几乎每次都能挑中有用的线索，选对的比例是 96.98%。有意思的是，我只把训练时的两个答题栏换了个位置，标记没动。再一测，它选对的比例只剩 35.42%。">In Eruntyka Study 14, I kept the markers fixed and swapped the two answer slots during training. The Transformer chose the useful clue 35.42% of the time, down from 96.98%. This experiment alone cannot establish a general tendency toward curiosity.</p><small data-cn="Eruntyka · 第 14 组实验">Eruntyka · Study 14</small></div>
+      <summary><small>03</small><span data-copy-id="R09">Can swapping answer slots change which clue a model picks?</span></summary>
+      <div><p data-copy-id="R10">In Eruntyka Study 14, I kept the markers fixed and swapped the two answer slots during training. The Transformer chose the useful clue 35.42% of the time, down from 96.98%. This experiment alone cannot establish a general tendency toward curiosity.</p><small>Eruntyka · Study 14</small></div>
      </details>
     </div>
    </div>
@@ -827,44 +783,44 @@ body.still #home .controls .scroll{transition:none}
  </section>
  <section id="papers" class="content">
    <div class="wrap">
-    <p class="kicker"><svg><use href="#shine"/></svg><span data-cn="研究成果 · Zenodo">Research on Zenodo</span></p>
-    <h2 tabindex="-1" data-cn="精选&lt;em&gt;预印本&lt;/em&gt;">Selected <em>preprints</em></h2>
-    <div class="chooser" role="group" aria-label="Choose preprint" data-label="选择预印本"><svg class="thread" aria-hidden="true" viewBox="0 0 400 46" preserveAspectRatio="none"><defs><linearGradient id="dust"><stop stop-color="#b0ebff" stop-opacity=".25"/><stop offset=".5" stop-color="#d8ecff" stop-opacity=".66"/><stop offset="1" stop-color="#a8dbff" stop-opacity=".25"/></linearGradient></defs><path d="M0 28 Q200 -4 400 28" fill="none" stroke="url(#dust)" stroke-width=".85" vector-effect="non-scaling-stroke"/></svg><button class="select-paper" aria-pressed="true" aria-controls="paper1" style="--sy:28px"><span class="spark" aria-hidden="true"></span><span class="ordinal">01</span></button><button class="select-paper" aria-pressed="false" aria-controls="paper2" style="--sy:16px"><span class="spark" aria-hidden="true"></span><span class="ordinal">02</span></button><button class="select-paper" aria-pressed="false" aria-controls="paper3" style="--sy:12px"><span class="spark" aria-hidden="true"></span><span class="ordinal">03</span></button><button class="select-paper" aria-pressed="false" aria-controls="paper4" style="--sy:16px"><span class="spark" aria-hidden="true"></span><span class="ordinal">04</span></button><button class="select-paper" aria-pressed="false" aria-controls="paper5" style="--sy:28px"><span class="spark" aria-hidden="true"></span><span class="ordinal">05</span></button></div>
+    <p class="kicker"><svg><use href="#shine"/></svg><span>Research on Zenodo</span></p>
+    <h2 tabindex="-1">Selected <em>preprints</em></h2>
+    <div class="chooser" role="group" aria-label="Choose preprint"><svg class="thread" aria-hidden="true" viewBox="0 0 400 46" preserveAspectRatio="none"><defs><linearGradient id="dust"><stop stop-color="#b0ebff" stop-opacity=".25"/><stop offset=".5" stop-color="#d8ecff" stop-opacity=".66"/><stop offset="1" stop-color="#a8dbff" stop-opacity=".25"/></linearGradient></defs><path d="M0 28 Q200 -4 400 28" fill="none" stroke="url(#dust)" stroke-width=".85" vector-effect="non-scaling-stroke"/></svg><button class="select-paper" aria-pressed="true" aria-controls="paper1" style="--sy:28px"><span class="spark" aria-hidden="true"></span><span class="ordinal">01</span></button><button class="select-paper" aria-pressed="false" aria-controls="paper2" style="--sy:16px"><span class="spark" aria-hidden="true"></span><span class="ordinal">02</span></button><button class="select-paper" aria-pressed="false" aria-controls="paper3" style="--sy:12px"><span class="spark" aria-hidden="true"></span><span class="ordinal">03</span></button><button class="select-paper" aria-pressed="false" aria-controls="paper4" style="--sy:16px"><span class="spark" aria-hidden="true"></span><span class="ordinal">04</span></button><button class="select-paper" aria-pressed="false" aria-controls="paper5" style="--sy:28px"><span class="spark" aria-hidden="true"></span><span class="ordinal">05</span></button></div>
     <div class="records" aria-live="polite"><article class="paper" id="paper1" data-version="3.0" data-subtitle="">
- <div><span data-cn="量子记忆">Quantum memory</span><small>2026 · v3.0</small></div>
- <div><h3 lang="en">How Often Can a Quantum Memory Give Away Its Advantage?</h3><p data-copy-id="P1.04" data-cn="在这个随机游走游戏里，一个量子比特只用 53 步，累计得分就超过了两状态经典设备在任意时长内能达到的上限。换成三个量子比特与八状态经典设备比较，358 步就够了。">In this random walk game, a single qubit takes 53 steps to beat the cumulative score of any two-state classical device, however long it plays. For three qubits against eight classical states, 358 steps suffice.</p></div>
- <div class="paper-controls"><a class="quiet" href="https://doi.org/10.5281/zenodo.25498387" target="_blank" rel="noopener noreferrer"><span data-cn="阅读预印本">Read preprint</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet cite"><svg><use href="#copy"/></svg><span data-cn="复制引用">Copy citation</span></button></div>
+ <div><span>Quantum memory</span><small>2026 · v3.0</small></div>
+ <div><h3 lang="en">How Often Can a Quantum Memory Give Away Its Advantage?</h3><p data-copy-id="P1.04">In this random walk game, a single qubit takes 53 steps to beat the cumulative score of any two-state classical device, however long it plays. For three qubits against eight classical states, 358 steps suffice.</p></div>
+ <div class="paper-controls"><a class="quiet" href="https://doi.org/10.5281/zenodo.25498387" target="_blank" rel="noopener noreferrer"><span>Read preprint</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet cite"><svg><use href="#copy"/></svg><span>Copy citation</span></button></div>
  </article>
 <article class="paper" id="paper2" data-version="1.0" data-subtitle="">
- <div><span data-cn="门控层宽度">Gated layers</span><small>2026 · v1.0</small></div>
- <div><h3 lang="en">Every Scalar Projection Has Width Two. How Wide Is the Gated Layer?</h3><p data-copy-id="P2.04" data-cn="我分析了两族门控层的宽度需求。在每个非零标量投影上，两族都只需宽度 2，但要同时一致逼近 2h 个输出，它们的最小宽度分别达到 3h 和 4h。">I analyze the width requirements of two families of gated layers. Each nonzero scalar projection needs width 2 in both families, yet uniformly approximating 2h outputs at once requires minimum widths of 3h and 4h.</p></div>
- <div class="paper-controls"><a class="quiet" href="https://doi.org/10.5281/zenodo.25231517" target="_blank" rel="noopener noreferrer"><span data-cn="阅读预印本">Read preprint</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet cite"><svg><use href="#copy"/></svg><span data-cn="复制引用">Copy citation</span></button></div>
+ <div><span>Gated layers</span><small>2026 · v1.0</small></div>
+ <div><h3 lang="en">Every Scalar Projection Has Width Two. How Wide Is the Gated Layer?</h3><p data-copy-id="P2.04">I analyze the width requirements of two families of gated layers. Each nonzero scalar projection needs width 2 in both families, yet uniformly approximating 2h outputs at once requires minimum widths of 3h and 4h.</p></div>
+ <div class="paper-controls"><a class="quiet" href="https://doi.org/10.5281/zenodo.25231517" target="_blank" rel="noopener noreferrer"><span>Read preprint</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet cite"><svg><use href="#copy"/></svg><span>Copy citation</span></button></div>
  </article>
 <article class="paper" id="paper3" data-version="1.0" data-subtitle="Minimax estimation of standardized binary rewards under drift">
- <div><span data-cn="反馈采样">Adaptive sampling</span><small>2026 · v1.0</small></div>
- <div><h3 lang="en">When Feedback Loses Its Edge and Gets It Back</h3><p data-copy-id="P3.04" data-cn="在特定二元奖励估计问题中，我固定采样预算，比较反馈采样和预分配的表现。随着历史数据与当前分布的差异增大，反馈采样的相对优势可以先降再升。">For a specific binary reward estimation setting with a fixed sampling budget, I compare feedback sampling against pre-allocation. As the gap between historical data and the current distribution grows, the edge of feedback sampling can dip first and then rise again.</p></div>
- <div class="paper-controls"><a class="quiet" href="https://doi.org/10.5281/zenodo.25231867" target="_blank" rel="noopener noreferrer"><span data-cn="阅读预印本">Read preprint</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet cite"><svg><use href="#copy"/></svg><span data-cn="复制引用">Copy citation</span></button></div>
+ <div><span>Adaptive sampling</span><small>2026 · v1.0</small></div>
+ <div><h3 lang="en">When Feedback Loses Its Edge and Gets It Back</h3><p data-copy-id="P3.04">For a specific binary reward estimation setting with a fixed sampling budget, I compare feedback sampling against pre-allocation. As the gap between historical data and the current distribution grows, the edge of feedback sampling can dip first and then rise again.</p></div>
+ <div class="paper-controls"><a class="quiet" href="https://doi.org/10.5281/zenodo.25231867" target="_blank" rel="noopener noreferrer"><span>Read preprint</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet cite"><svg><use href="#copy"/></svg><span>Copy citation</span></button></div>
  </article>
 <article class="paper" id="paper4">
- <div><span data-cn="数论">Number theory</span><small>2026 · Lean 4 · v2</small></div>
- <div><h3 lang="en">The rank of short integer relations in the lonely runner problem</h3><p data-copy-id="P4.04" data-cn="设 n 名跑者以正实速度沿单位圆奔跑，每个时刻都至少有一人离原点不超过 1/(n+1)。我用三角多项式的乘积给时刻加权。关键在于，删去两个坐标后，仍能用同一套权重估计其余跑者的贡献。由此得到至少 n/2 − O(n/log n) 条线性独立的短整数关系。核心秩定理已用 Lean 4 核验。">Suppose n runners move at positive real speeds around the unit circle. At every instant, at least one runner is within 1/(n+1) of the origin. I weight time by a product of trigonometric polynomials. A two-coordinate deletion lemma lets me use the same weight to bound the remaining runners’ contributions. This yields at least n/2 − O(n/log n) linearly independent short integer relations. Lean 4 verifies the core rank theorem.</p></div>
- <div class="paper-controls"><a class="quiet" href="https://doi.org/10.5281/zenodo.24372259" target="_blank" rel="noopener noreferrer"><span data-cn="阅读预印本">Read preprint</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet cite"><svg><use href="#copy"/></svg><span data-cn="复制引用">Copy citation</span></button></div>
+ <div><span>Number theory</span><small>2026 · Lean 4 · v2</small></div>
+ <div><h3 lang="en">The rank of short integer relations in the lonely runner problem</h3><p data-copy-id="P4.04">Suppose n runners move at positive real speeds around the unit circle. At every instant, at least one runner is within 1/(n+1) of the origin. I weight time by a product of trigonometric polynomials. A two-coordinate deletion lemma lets me use the same weight to bound the remaining runners’ contributions. This yields at least n/2 − O(n/log n) linearly independent short integer relations. Lean 4 verifies the core rank theorem.</p></div>
+ <div class="paper-controls"><a class="quiet" href="https://doi.org/10.5281/zenodo.24372259" target="_blank" rel="noopener noreferrer"><span>Read preprint</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet cite"><svg><use href="#copy"/></svg><span>Copy citation</span></button></div>
  </article>
 <article class="paper" id="paper5">
- <div><span data-cn="代数">Algebra</span><small>2026 · Lean 4 · v2</small></div>
- <div><h3 lang="en">Seeded infinite models of the Austin identities E5093 and E5107</h3><p data-copy-id="P5.04" data-cn="围绕 Austin 恒等式 E5093 与 E5107，我证明每张合适的有限部分运算表都能补全成自然数上的模型，同时保留已填项。借助一张 12 项种子表，我由此构造出五条 SAIR 蕴涵的反例，并在 Lean 4 中完成核验。">For the Austin identities E5093 and E5107, I prove that every suitable finite partial operation table can be completed into a model on the natural numbers while preserving all filled entries. A single 12-entry seed table then produces counterexamples to five SAIR implications, all verified in Lean 4.</p></div>
- <div class="paper-controls"><a class="quiet" href="https://doi.org/10.5281/zenodo.24360387" target="_blank" rel="noopener noreferrer"><span data-cn="阅读预印本">Read preprint</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet cite"><svg><use href="#copy"/></svg><span data-cn="复制引用">Copy citation</span></button></div>
+ <div><span>Algebra</span><small>2026 · Lean 4 · v2</small></div>
+ <div><h3 lang="en">Seeded infinite models of the Austin identities E5093 and E5107</h3><p data-copy-id="P5.04">For the Austin identities E5093 and E5107, I prove that every suitable finite partial operation table can be completed into a model on the natural numbers while preserving all filled entries. A single 12-entry seed table then produces counterexamples to five SAIR implications, all verified in Lean 4.</p></div>
+ <div class="paper-controls"><a class="quiet" href="https://doi.org/10.5281/zenodo.24360387" target="_blank" rel="noopener noreferrer"><span>Read preprint</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet cite"><svg><use href="#copy"/></svg><span>Copy citation</span></button></div>
  </article></div>
    </div>
  </section>
  <section id="about" class="content">
    <div class="wrap profile">
     <div>
-     <p class="kicker"><svg><use href="#shine"/></svg><span data-cn="关于我">About me</span></p>
-     <h2 tabindex="-1" data-cn="&lt;em&gt;视差&lt;/em&gt;"><em>Parallax</em></h2>
-     <p data-copy-id="A03" data-cn="我现在读大二，独立做研究。高中时我迷上了神经科学，尤其好奇大脑怎样从纷繁的感官信号里辨认出熟悉的形状。后来参加算法竞赛，我常在题解里那句「很容易看出」前停下来。写下第一行推导之前，解题人已经认出了某种结构。我想把这份直觉也讲清楚，让读者换一道题，依然知道该往哪里看。">I’m a second-year undergraduate doing independent research. In high school, I fell in love with neuroscience, fascinated by how the brain picks out familiar shapes in a flood of sensory signals. Later, in programming contests, I kept pausing at the words “it’s easy to see.” Before writing the first line of a proof, the solver had already recognized a pattern. I wanted to put that intuition into words so someone facing a different problem would know where to look.</p>
-     <p data-copy-id="A04" data-cn="我常想，另一种智慧仰望同一片星空，也许会用全然不同的概念，把几千年的观测压缩成几条定律。倘若它也用同一条定律解释苹果的下落和月球的绕行，我们就有了翻译「引力」的起点。在它眼里，还有哪些我们分开研究了几百年的现象，一眼就能看出是同一回事？">I imagine another intelligence studying the same sky, compressing millennia of observations into a few laws in terms quite foreign to us. If a single law of theirs accounted for both a falling apple and the Moon’s orbit, we’d have a place to begin translating “gravity.” What else might they recognize at a glance as a single pattern where we’ve seen separate phenomena for centuries?</p>
-     <p class="awards" data-cn="首个 XCPC 赛季 · ICPC 东亚区域赛铜牌，邀请赛打星参赛达到金牌线，网络赛排名 #800。">XCPC · ICPC East Asia Regional bronze. My unofficial team reached the gold cutoff at an invitational. Online contest rank #800.</p>
+     <p class="kicker"><svg><use href="#shine"/></svg><span>About me</span></p>
+     <h2 tabindex="-1"><em>Parallax</em></h2>
+     <p data-copy-id="A03">I’m a second-year undergraduate doing independent research. In high school, I fell in love with neuroscience, fascinated by how the brain picks out familiar shapes in a flood of sensory signals. Later, in programming contests, I kept pausing at the words “it’s easy to see.” Before writing the first line of a proof, the solver had already recognized a pattern. I wanted to put that intuition into words so someone facing a different problem would know where to look.</p>
+     <p data-copy-id="A04">I imagine another intelligence studying the same sky, compressing millennia of observations into a few laws in terms quite foreign to us. If a single law of theirs accounted for both a falling apple and the Moon’s orbit, we’d have a place to begin translating “gravity.” What else might they recognize at a glance as a single pattern where we’ve seen separate phenomena for centuries?</p>
+     <p class="awards">XCPC · ICPC East Asia Regional bronze. My unofficial team reached the gold cutoff at an invitational. Online contest rank #800.</p>
      <a class="email" href="mailto:jasonypeng@163.com"><svg><use href="#mail"/></svg>jasonypeng@163.com<svg class="ne"><use href="#arrow"/></svg></a>
     </div>
     
@@ -872,32 +828,36 @@ body.still #home .controls .scroll{transition:none}
  </section>
  <section id="support" class="content">
   <div class="wrap">
-   <p class="kicker"><svg><use href="#shine"/></svg><span data-cn="科研支持">Research support</span></p>
-   <h2 tabindex="-1" data-copy-id="S02" data-cn="支持我的&lt;em&gt;研究&lt;/em&gt;">Support my <em>research</em></h2>
-   <p data-copy-id="S03" data-cn="我希望通过 OpenAI 官方渠道获得 ChatGPT 和 Codex 额度，或科研软件与订阅报销。这些支持会直接用于核对课程顺序证明、复算 Eruntyka，以及整理可复核的研究记录。">I am seeking ChatGPT and Codex credits through official OpenAI channels, or reimbursement for research software and subscriptions. This support goes directly toward checking curriculum-order proofs, rerunning Eruntyka experiments, and organizing verifiable research records.</p>
-   <div class="intro-actions"><a class="pill" href="mailto:jasonypeng@163.com?subject=Research%20support"><span data-cn="联系我">Get in touch</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet" id="brief"><span data-cn="科研简报">Research brief</span><svg><use href="#arrow"/></svg></button></div>
+   <p class="kicker"><svg><use href="#shine"/></svg><span>Research support</span></p>
+   <h2 tabindex="-1" data-copy-id="S02">Support my <em>research</em></h2>
+   <p data-copy-id="S03">I am seeking ChatGPT and Codex credits through official OpenAI channels, or reimbursement for research software and subscriptions. This support goes directly toward checking curriculum-order proofs, rerunning Eruntyka experiments, and organizing verifiable research records.</p>
+   <div class="intro-actions"><a class="pill" href="mailto:jasonypeng@163.com?subject=Research%20support"><span>Get in touch</span><svg class="ne"><use href="#arrow"/></svg></a><button class="quiet" id="brief"><span>Research brief</span><svg><use href="#arrow"/></svg></button></div>
   </div>
  </section>
 </main>
 
-<footer><a class="brand" href="#home"><img width="41" height="40" src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNTYgNDYiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZmlsbD0iI2FjZjZmZiIgZD0iTTIgMTMgMjQgMTQgNTIgMiAzMCAzMyAxNiAyOVoiLz48cGF0aCBmaWxsPSIjNWRkY2VhIiBkPSJNMiAxMyAyNiAyMSA1MiAyIDE2IDI5WiIvPjxwYXRoIGZpbGw9IiMzNjg3YzgiIGQ9Im0xNiAyOSA5LTggNCAyMVoiLz48cGF0aCBmaWxsPSIjZmY5MWJjIiBkPSJNMjUgMjEgNTIgMiAzNiAzMVoiLz48cGF0aCBmaWxsPSIjZmZjY2RmIiBkPSJNMjUgMjEgMzYgMzEgNDIgNDBaIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTM2IDMxIDUyIDIgNDIgNDBaIi8+PHBhdGggZmlsbD0iI2ZmZjdkNyIgZD0iTTEyIDBxMSA1IDYgNi01IDEtNiA2LTEtNS02LTYgNS0xIDYtNiIvPjwvc3ZnPgo=" alt="">Jason Peng</a><span>© 2026 Jason Peng</span><span class="credit" data-copy-id="N10" data-cn="本页由 Jason Peng 驾驶 &lt;em&gt;Astra 6.2&lt;/em&gt; 制作">Built by Jason Peng at the helm of <em>Astra 6.2</em></span><a class="quiet" href="#home"><span data-cn="返回顶部">Back to top</span><svg class="up"><use href="#arrow"/></svg></a></footer>
+<footer><a class="brand" href="#home"><img width="41" height="40" src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNTYgNDYiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZmlsbD0iI2FjZjZmZiIgZD0iTTIgMTMgMjQgMTQgNTIgMiAzMCAzMyAxNiAyOVoiLz48cGF0aCBmaWxsPSIjNWRkY2VhIiBkPSJNMiAxMyAyNiAyMSA1MiAyIDE2IDI5WiIvPjxwYXRoIGZpbGw9IiMzNjg3YzgiIGQ9Im0xNiAyOSA5LTggNCAyMVoiLz48cGF0aCBmaWxsPSIjZmY5MWJjIiBkPSJNMjUgMjEgNTIgMiAzNiAzMVoiLz48cGF0aCBmaWxsPSIjZmZjY2RmIiBkPSJNMjUgMjEgMzYgMzEgNDIgNDBaIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTM2IDMxIDUyIDIgNDIgNDBaIi8+PHBhdGggZmlsbD0iI2ZmZjdkNyIgZD0iTTEyIDBxMSA1IDYgNi01IDEtNiA2LTEtNS02LTYgNS0xIDYtNiIvPjwvc3ZnPgo=" alt="">Jason Peng</a><span>© 2026 Jason Peng</span><span class="credit" data-copy-id="N10">Built by Jason Peng at the helm of <em>Astra 6.2</em></span><a class="quiet" href="#home"><span>Back to top</span><svg class="up"><use href="#arrow"/></svg></a></footer>
 <dialog id="sheet" aria-labelledby="sheet-title">
- <button id="close" aria-label="Close" data-label="关闭"><svg viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></svg></button>
+ <button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></svg></button>
  <p class="kicker">Jason Peng · 2026</p>
- <h2 id="sheet-title" data-cn="科研支持简报">Research brief</h2>
+ <h2 id="sheet-title">Research brief</h2>
  <div id="summary">
-  <p data-copy-id="B03" data-cn="我是 Jason Peng，目前读大二，独立做研究，也参加算法竞赛。我关注改变一个条件会怎样影响模型的表现或证明的结论。">I’m Jason Peng, a second-year undergraduate and competitive programmer. I study how changing a single condition affects a model’s behavior or the conclusion of a proof.</p>
-  <p data-copy-id="B04" data-cn="以下三篇 Zenodo 预印本分别围绕量子记忆优势、门控层最小宽度与自适应采样优势展开。">The three Zenodo preprints below summarize my recent results on quantum memory, gated layer width, and adaptive sampling.</p>
-  <p><span data-copy-id="B05" data-cn="在随机游走游戏中，单量子比特 53 步和三量子比特 358 步的累计分分别超过任意时长两状态和八状态经典设备的上限。">In a random-walk game, one qubit in 53 steps and three qubits in 358 steps surpass the cumulative score ceilings of any two-state and eight-state classical devices of arbitrary duration.</span><br><a href="https://doi.org/10.5281/zenodo.25498387" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25498387</a></p>
-  <p><span data-copy-id="B07" data-cn="两族门控层在单个非零标量投影上都只需宽度 2，但同时一致逼近 2h 个输出时的最小宽度分别为 3h 和 4h。">Two families of gated layers each need only width 2 for a single nonzero scalar projection, yet require minimum widths of 3h and 4h to uniformly approximate 2h outputs simultaneously.</span><br><a href="https://doi.org/10.5281/zenodo.25231517" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25231517</a></p>
-  <p><span data-copy-id="B09" data-cn="在固定预算的特定二元奖励估计中，随着历史数据与当前分布差异增大，反馈采样相对预分配的优势可以先降再升。">In a fixed-budget binary reward estimation task, as the gap between historical data and the current distribution widens, the advantage of feedback sampling over pre-allocation can fall and then rise again.</span><br><a href="https://doi.org/10.5281/zenodo.25231867" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25231867</a></p>
-  <p data-copy-id="B11" data-cn="我希望通过 OpenAI 官方渠道申请 ChatGPT 和 Codex 额度，或科研软件与订阅报销，用于核对课程顺序证明、复算 Eruntyka 并整理可复核记录。">I am requesting ChatGPT and Codex credits through official OpenAI channels, or reimbursement for research software and subscriptions, to check curriculum-order proofs, rerun the Eruntyka experiments, and organize verifiable records.</p>
+  <p data-copy-id="B03">I’m Jason Peng, a second-year undergraduate and competitive programmer. I study how changing a single condition affects a model’s behavior or the conclusion of a proof.</p>
+  <p data-copy-id="B04">The three Zenodo preprints below summarize my recent results on quantum memory, gated layer width, and adaptive sampling.</p>
+  <p><span data-copy-id="B05">In a random-walk game, one qubit in 53 steps and three qubits in 358 steps surpass the cumulative score ceilings of any two-state and eight-state classical devices of arbitrary duration.</span><br><a href="https://doi.org/10.5281/zenodo.25498387" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25498387</a></p>
+  <p><span data-copy-id="B07">Two families of gated layers each need only width 2 for a single nonzero scalar projection, yet require minimum widths of 3h and 4h to uniformly approximate 2h outputs simultaneously.</span><br><a href="https://doi.org/10.5281/zenodo.25231517" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25231517</a></p>
+  <p><span data-copy-id="B09">In a fixed-budget binary reward estimation task, as the gap between historical data and the current distribution widens, the advantage of feedback sampling over pre-allocation can fall and then rise again.</span><br><a href="https://doi.org/10.5281/zenodo.25231867" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25231867</a></p>
+  <p data-copy-id="B11">I am requesting ChatGPT and Codex credits through official OpenAI channels, or reimbursement for research software and subscriptions, to check curriculum-order proofs, rerun the Eruntyka experiments, and organize verifiable records.</p>
   <p>Jason Peng · jasonypeng@163.com</p>
  </div>
- <div class="intro-actions"><button class="pill" id="copyBrief"><svg><use href="#copy"/></svg><span data-cn="复制简报">Copy brief</span></button><button class="quiet" id="download" data-cn="下载文本 ↓">Download TXT ↓</button></div>
+ <div class="intro-actions"><button class="pill" id="copyBrief"><svg><use href="#copy"/></svg><span>Copy brief</span></button><button class="quiet" id="download">Download TXT ↓</button></div>
 </dialog>
-<dialog id="manual" aria-labelledby="manualTitle"><p id="manualTitle" data-cn="复制下方文字">Select and copy the text below</p><textarea readonly rows="7" aria-labelledby="manualTitle"></textarea><form method="dialog"><button class="pill" data-cn="完成">Done</button></form></dialog>
+<dialog id="manual" aria-labelledby="manualTitle"><p id="manualTitle">Select and copy the text below</p><textarea readonly rows="7" aria-labelledby="manualTitle"></textarea><form method="dialog"><button class="pill">Done</button></form></dialog>
 <div id="toast" role="status"></div>
+<audio id="waltz" loop preload="none" src="flowers.mp3"></audio>
+<!-- Tchaikovsky, Waltz of the Flowers, Op. 71a. Piano excerpt.
+Salamander Grand Piano samples by Alexander Holm, CC BY 3.0, trimmed, transposed and mixed.
+https://tonejs.github.io/audio/salamander/ | https://creativecommons.org/licenses/by/3.0/ -->
 <template id="font-licenses">Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts) DMSans-Italic[opsz,wght].ttf: Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -1813,9 +1773,9 @@ function skyTheatre(el) {
   if(typeof audio==='undefined'||!music||!audio||audio.state!=='running'||!bus)return;
   const ctx=audio,now=ctx.currentTime;
   const tone=ctx.createOscillator(),volume=ctx.createGain();
-  tone.frequency.value=[392,440,523.25,587.33,659.25][i];
+  tone.frequency.value=[369.99,440,493.88,587.33,659.25][i];
   volume.gain.setValueAtTime(.0001,now);
-  volume.gain.exponentialRampToValueAtTime(.095,now+.045);
+  volume.gain.exponentialRampToValueAtTime(.034,now+.045);
   volume.gain.exponentialRampToValueAtTime(.0001,now+1.65);
   tone.connect(volume);volume.connect(bus);tone.start(now);tone.stop(now+1.67)
  }
@@ -2307,14 +2267,9 @@ const all=(s,root=document)=>[...root.querySelectorAll(s)];
 const on=(s,fun)=>one(s).addEventListener('click',fun);
 const mast=one('.mast'),menu=one('#menu'),home=one('#home'),motion=one('#motion'),sound=one('#sound');
 const theatre=skyTheatre(one('#ether'));
-const names=[['Silk','Silk'],['Iridescence','虹彩'],['Afterimage','残像']];
-const texts=all('[data-cn]').map(el=>[el,el.innerHTML,el.dataset.cn]);
-const labels=all('[data-label]').map(el=>[el,el.getAttribute('aria-label'),el.dataset.label]);
+const names=['Silk','Iridescence','Afterimage'];
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-let lang=0,scene=0,still=reduced.matches,visible=true,music=false;
-const tr=(a,b)=>lang?b:a;
-function localRead(key){try{return localStorage.getItem('zt-'+key)}catch{return null}}
-function localSave(key,value){try{localStorage.setItem('zt-'+key,value)}catch{}}
+let scene=0,still=reduced.matches,visible=true,music=false;
 // The expanded navigation borrows its height from the scene below it.
 function measureMenu(){
  if(!mast.classList.contains('open'))return;
@@ -2329,7 +2284,7 @@ function setMenu(open){
  if(open)measureMenu();
  syncTimeline();
  menu.setAttribute('aria-expanded',String(open));
- menu.setAttribute('aria-label',open?tr('Close menu','关闭菜单'):tr('Open menu','打开菜单')); 
+ menu.setAttribute('aria-label',open?'Close menu':'Open menu'); 
 }
 on('#menu',()=>{
  const open=!mast.classList.contains('open');setMenu(open);
@@ -2367,9 +2322,9 @@ function syncMotion(){
  syncTimeline();
  document.body.classList.toggle('still',still);
  theatre.freeze(still,document.hidden||!!one('dialog[open]'));
- motion.setAttribute('aria-label',still?tr('Play animation','播放动画'):tr('Pause animation','暂停动画'));
+ motion.setAttribute('aria-label',still?'Play animation':'Pause animation');
  motion.title=motion.getAttribute('aria-label');
- one('path',motion).setAttribute('d',still?'M6 4 19 12 6 20Z':'M9 5v14m6-14v14');
+ one('path',motion).setAttribute('d',still?'M7 5.5 18 12 7 18.5Z':'M8.25 5.5v13m7.5-13v13');
 }
 const tracks=all('.scene-track');
 // The cue belongs to the first visit to the top of this document.
@@ -2470,7 +2425,7 @@ function setScene(n){
  scene=next;
  theatre.change(scene);
  const caption=one('#caption');
- caption.textContent=names[scene][lang];
+ caption.textContent=names[scene];
  if(changed&&!still)caption.animate([{opacity:0,transform:'translateY(3px)'},{opacity:1,transform:'translateY(0)'}],{duration:600,easing:'ease-out'});
  if(changed||!timeline){
   if(timeline)timeline.cancel();
@@ -2527,72 +2482,46 @@ buttons.forEach((b,i)=>{
 });
 pages.forEach((page,i)=>page.hidden=i!==0);
 
-let audio,bus,repeat;
-function chimes(){
- if(!music||document.hidden)return;
- const notes=[0,7,14,19,16,7,12,4,5,12,21,16,14,9,7,2];
- const now=audio.currentTime;
- notes.forEach((step,i)=>{
-   const t=now+i*1.6;
-   for(const [harmonic,volume] of [[1,.047],[2,.013],[.5,.026]]){
-     const osc=audio.createOscillator(),amp=audio.createGain();
-     osc.frequency.value=220*harmonic*2**(step/12);
-     amp.gain.setValueAtTime(.0001,t);amp.gain.exponentialRampToValueAtTime(volume,t+.33);
-     amp.gain.exponentialRampToValueAtTime(.0001,t+6.9);
-     osc.connect(amp).connect(bus);osc.start(t);osc.stop(t+7);
-   }
- });
-}
+let audio,bus;
+const waltz=one('#waltz');
+let fadeTimer,attempt=0;
 function soundLabel(){
- sound.setAttribute('aria-pressed',music);
- sound.setAttribute('aria-label',tr('Ambient sound','环境音'));
- sound.title=music?tr('Mute','关闭声音'):tr('Play ambient sound','播放环境音');
- one('span',sound).textContent=music?tr('Sound on','声音已开'):tr('Sound off','声音已关');
+ sound.setAttribute('aria-pressed',String(music));
+ sound.title=(music?'Pause':'Play')+' Waltz of the Flowers · Tchaikovsky, piano';
+ sound.setAttribute('aria-label',sound.title);
 }
-function mute(){
- music=false;clearInterval(repeat);
- const old=audio;
- if(old){
-  bus.gain.setTargetAtTime(0,old.currentTime,.045);
-  setTimeout(()=>old.close().catch(()=>{}),320);
- }
- audio=null;soundLabel();
+function pauseWaltz(){
+ clearTimeout(fadeTimer);
+ if(!audio||!bus){waltz.pause();return}
+ bus.gain.setTargetAtTime(0,audio.currentTime,.045);
+ fadeTimer=setTimeout(()=>{waltz.pause()},260);
 }
-on('#sound',async()=>{
- if(music){mute();return}
+async function playWaltz(){
+ const id=++attempt;
+ clearTimeout(fadeTimer);
  try{
-   const Ctx=window.AudioContext||window.webkitAudioContext;
-   audio=new Ctx();bus=audio.createGain();bus.gain.value=.78;bus.connect(audio.destination);
-   const source=audio;music=true;soundLabel();await source.resume();
-   if(!music||audio!==source)return;
-   chimes();repeat=setInterval(chimes,25600);
- }catch{mute();toast(tr('Your browser blocked audio','浏览器未允许播放声音'))}
+  const Ctx=window.AudioContext||window.webkitAudioContext;
+  if(!audio&&Ctx){
+   audio=new Ctx();bus=audio.createGain();bus.gain.value=0;
+   audio.createMediaElementSource(waltz).connect(bus).connect(audio.destination);
+  }
+  if(bus)bus.gain.setTargetAtTime(.46,audio.currentTime,.12);
+  else waltz.volume=.46;
+  await Promise.all([audio?.resume(),waltz.play()]);
+ }catch{
+  if(id!==attempt)return;
+  music=false;soundLabel();waltz.pause();toast('Unable to play music. Try again.');
+ }
+}
+on('#sound',()=>{
+ music=!music;soundLabel();
+ if(music)playWaltz();
+ else{attempt++;pauseWaltz()}
 });
 document.addEventListener('visibilitychange',()=>{
  syncMotion();
- if(music&&audio){
-  if(document.hidden){clearInterval(repeat);audio.suspend().catch(mute)}
-  else{audio.resume().catch(mute);chimes();repeat=setInterval(chimes,25600)}
- }
-});
-const metaDescription=one('meta[name="description"]');
-const englishDescription=metaDescription.content;
-function translate(l){
- metaDescription.content=l?metaDescription.dataset.cnMeta:englishDescription;
- lang=l;
- document.documentElement.lang=l?'zh-CN':'en';
- document.title=tr('Jason Peng — Mathematics & Intelligence','Jason Peng — 数学与智能');
- for(const row of texts)row[0].innerHTML=row[1+l];
- for(const row of labels)row[0].setAttribute('aria-label',row[1+l]);
- one('#language span').textContent=tr('中','En');
- one('#language').setAttribute('aria-label',tr('切换为中文','Switch to English'));
- setScene(scene);soundLabel();setMenu(false);markNav();theatre.resize();
-}
-on('#language',()=>{
- const el=targets.findLast(s=>s.getBoundingClientRect().top<=innerHeight*.4);
- const top=el?.getBoundingClientRect().top;
- translate(1-lang);localSave('language',String(lang));
- if(el&&el!==home)window.scrollBy({top:el.getBoundingClientRect().top-top,behavior:'instant'});
+ if(document.hidden){attempt++;clearTimeout(fadeTimer);waltz.pause()}
+ else if(music)playWaltz();
 });
 const sheet=one('#sheet'),manual=one('#manual'),notice=one('#toast');
 const hideNotice=()=>notice.classList.remove('visible');
@@ -2618,7 +2547,7 @@ all('.cite').forEach(b=>b.addEventListener('click',()=>{
  const title=one('h3',paper).textContent+(paper.dataset.subtitle?': '+paper.dataset.subtitle:'');
  const version=paper.dataset.version?' (v'+paper.dataset.version+')':'';
  const citation='Peng, Y. J. (2026). '+title+(/[.?!]$/.test(title)?'':'.')+version+' [Preprint]. Zenodo. '+one('a',paper).href;
- copyText(citation,tr('Citation copied','已复制引用'));
+ copyText(citation,'Citation copied');
 }));
 on('#brief',()=>sheet.showModal());
 on('#close',()=>sheet.close());
@@ -2628,14 +2557,14 @@ for(const dlg of [sheet,manual])dlg.addEventListener('click',e=>{
  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close();
 });
 const brief=()=>one('#sheet-title').textContent+'\n\n'+one('#summary').innerText.trim().replaceAll('doi.org/','https://doi.org/');
-on('#copyBrief',()=>copyText(brief(),tr('Research brief copied','已复制科研简报')));
+on('#copyBrief',()=>copyText(brief(),'Research brief copied'));
 on('#download',()=>{
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+brief()],{type:'text/plain;charset=utf-8'}));
- a.download='Jason-Peng-'+tr('research-brief','科研简报')+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+ a.download='Jason-Peng-'+'research-brief'+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
 });
 new MutationObserver(syncMotion).observe(sheet,{attributes:true,attributeFilter:['open']});
 new MutationObserver(syncMotion).observe(manual,{attributes:true,attributeFilter:['open']});
-translate(localRead('language')==='1'?1:0);
+setScene(scene);soundLabel();setMenu(false);markNav();theatre.resize();
 window.addEventListener('load',markNav);
 
 </script></body></html>
