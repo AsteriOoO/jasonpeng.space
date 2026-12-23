@@ -1470,11 +1470,30 @@ function skyTheatre(el) {
   g.save();g.translate(12,4+lift*.43);g.rotate(-.073+.035*cos(t*.52));
   halo(-78,-48,370,'#fc6397',.16);
   shell(-88,-52,195,-.04);
-  // One open sweep, with the supporting marks behind the folded silhouette.
-  const rise=12*sin(t*.48)+lean*30;
-  curve(-340,170,-249,340+rise,188,228+rise,341,-35,
-        grad(-340,170,341,-35,['#ffc7b100','#ffdfb7bd','#ffefde99','#fad0aa00']),1.25);
-  diamond(-183,243+.56*rise,6+.8*cos(t*.72),'#ffe7be');
+  const rise=12*sin(t*.62)+lean*26;
+  const drift=5*cos(t*.47)+ax*5;
+  shell(220+drift,74+6*sin(.56*t),39,.47+.05*sin(.33*t));
+  // Both silks share a single sweep behind the near wing.
+  function ribbonEdge(u,reverse){
+   const x=-110,y=73,midX=-54,midY=223+rise,endX=349,endY=107+drift;
+   if(!reverse){
+    path(x,y);
+    g.bezierCurveTo(-284,177+rise+u*.57,-219,296+rise+u,midX,midY+u);
+    g.bezierCurveTo(101,153+rise+u,262,223+u*.73,endX,endY);
+   }else{
+    g.bezierCurveTo(262,223+u*.73,101,153+rise+u,midX,midY+u);
+    g.bezierCurveTo(-219,296+rise+u,-284,177+rise+u*.57,x,y);
+   }
+  }
+  function silkBand(a,b,c){
+   ribbonEdge(a,false);ribbonEdge(b,true);g.closePath();fill(c);
+  }
+  silkBand(-18,18,'#16499d');
+  silkBand(-18,-12,'#76f3ee');
+  silkBand(-12,0,grad(-237,240,320,149,['#377ed8','#3ab8ee','#75efed']));
+  silkBand(2,16,grad(-227,180,299,190,['#ffb3bc','#f06eab','#fa8daf']));
+  silkBand(3,4.6,'#fff0be');
+  silkBand(16,18,'#9a447c');
   facet(157,-227+8*sin(t*.44),.41+.24*sin(t*.4),8,'#b7fff5');
   g.translate(8,-2+lift*.57);g.scale(.94,.94);
   // Fold lines hinge around a shared spine.
